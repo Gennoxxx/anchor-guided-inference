@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "anchor-guided-inference: reproducible verification core"
+message: "Cite the companion software and the referenced Zenodo preprint."
+type: software
+authors:
+  - family-names: "Mendoza Morales"
+    given-names: "Marcos Genaro"
+    orcid: "https://orcid.org/0009-0009-1664-3864"
+    affiliation: "Wayne Kapital / VamPay"
+version: "0.1.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/Gennoxxx/anchor-guided-inference"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25723921"
+    description: "Preprint v1.0.0 on Zenodo (https://zenodo.org/records/25723921)"

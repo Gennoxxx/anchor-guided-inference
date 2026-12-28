@@ -1,0 +1,22 @@
+{
+  "title": "anchor-guided-inference: reproducible verification core",
+  "upload_type": "software",
+  "description": "Companion verification repository (Python stdlib and minimal Lean 4 proofs) for Anchor-Guided Inference (Zenodo 10.5281/zenodo.25723921, v1.0.0). Does not redistribute third-party engines or weights.",
+  "creators": [
+    {
+      "name": "Mendoza Morales, Marcos Genaro",
+      "affiliation": "Wayne Kapital / VamPay",
+      "orcid": "0009-0009-1664-3864"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25723921",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Preprint not peer reviewed. H1 and H2 are unconfirmed hypotheses."
+}
