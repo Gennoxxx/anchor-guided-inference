@@ -1,0 +1,23 @@
+name: Unpack initial package
+on:
+  push:
+    paths:
+      - '*.zip'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit contents
+        run: |
+          set -e
+          unzip -o anchor-guided-inference-v0.1.0.zip
+          rm anchor-guided-inference-v0.1.0.zip
+          test "$(find . -path ./.git -prune -o -type f -print | wc -l)" -eq 16
+          git config user.name "Gennoxxx"
+          git config user.email "genmzm@gmail.com"
+          git add -A
+          git commit -m "Initial commit: Anchor-Guided Inference Lean and Python package"
+          git push
