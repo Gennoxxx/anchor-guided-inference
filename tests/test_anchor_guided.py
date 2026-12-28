@@ -34,7 +34,7 @@ class TestAnchorGuided(unittest.TestCase):
         self.assertAlmostEqual(-math.log2(m13), 2.3823, places=3)
 
     def test_segmented_sieve_bounds(self) -> None:
-        self.assertEqual(segmented_sieve(2, 31, sieve(31)), [])
+        self.assertEqual(segmented_sieve(2, 31, sieve(31)), sieve(31))
         self.assertEqual(segmented_sieve(10, 5, [2]), [])
 
     def test_fail_closed(self) -> None:
