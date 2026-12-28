@@ -13,8 +13,8 @@ jobs:
       - name: Unpack and commit contents
         run: |
           set -e
-          unzip -o anchor-guided-inference-v0.1.0.zip
-          rm anchor-guided-inference-v0.1.0.zip
+          unzip -o '*.zip'
+          rm -f *.zip
           test "$(find . -path ./.git -prune -o -type f -print | wc -l)" -eq 16
           git config user.name "Gennoxxx"
           git config user.email "genmzm@gmail.com"
